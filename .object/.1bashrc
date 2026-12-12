@@ -3,7 +3,7 @@
 
 # User-defined prompt and design
 clear
-echo -e "\033[1;32m[*] BOOTING TERMUX-OS v3..."
+echo -e "\033[1;32m[*] BOOTING TERMUX-OS v5..."
 echo -ne "\033[1;36m[LOADING MODULES] \033[1;32m"
 for i in {1..25}; do
     echo -ne "█"
@@ -41,7 +41,7 @@ draw_banner() {
     
     print_center ""
     print_center "SYSTEM: ONLINE  |  USER: Hacrrr"
-    print_center "OS : Termux-OS v3 (Bash Shell)"
+    print_center "OS : Termux-OS v5 (Bash Shell)"
     print_center "SECURE CONNECTION ESTABLISHED"
     print_center ""
     draw_line "╚" "╝"
