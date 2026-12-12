@@ -120,7 +120,7 @@ Issues and pull requests are welcome. For larger changes, please open an issue f
 ## Contact
 
 - GitHub: [github.com/pxxkashzz](https://github.com/pxxkashzz)
-- Instagram: [instagram.com/_itz_pxxkashzzz_](https://instagram.com/_itz_pxxkashzzz_)
+- Instagram: [instagram.com/_itz_pxxkashzzz_](https://instagram.com/itsnotme._02)
 
 ## License
 
