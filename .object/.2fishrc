@@ -27,7 +27,7 @@ end
 
 function draw_banner
     clear
-    printf "\033[1;32m[*] BOOTING TERMUX-OS v3...\033[0m\n"
+    printf "\033[1;32m[*] BOOTING TERMUX-OS v5...\033[0m\n"
     printf "\033[1;36m[LOADING MODULES] \033[1;32m"
     for i in (seq 1 25)
         printf "\u2588"
@@ -42,7 +42,7 @@ function draw_banner
     figlet -c -f ASCII-Shadow -w $BOX_WIDTH "PROC" 2>/dev/null | lolcat 2>/dev/null; or printf "\033[1;35m  PROC\033[0m\n"
     print_center ""
     print_center "SYSTEM: ONLINE  |  USER: Hacrrr"
-    print_center "OS : Termux-OS v3 (Fish Shell)"
+    print_center "OS : Termux-OS v5 (Fish Shell)"
     print_center "SECURE CONNECTION ESTABLISHED"
     print_center ""
     draw_line \u255a \u255d
